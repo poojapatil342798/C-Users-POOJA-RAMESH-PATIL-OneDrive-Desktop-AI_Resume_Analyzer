@@ -1,0 +1,33 @@
+@'
+Skill,Category
+Python,Programming
+Java,Programming
+C,Programming
+C++,Programming
+SQL,Database
+MySQL,Database
+MongoDB,Database
+Pandas,Data Science
+NumPy,Data Science
+Excel,Data Analysis
+Power BI,Data Analysis
+Machine Learning,AI and ML
+Deep Learning,AI and ML
+Artificial Intelligence,AI and ML
+Scikit-learn,AI and ML
+TensorFlow,AI and ML
+PyTorch,AI and ML
+NLP,AI and ML
+Natural Language Processing,AI and ML
+Computer Vision,AI and ML
+OpenCV,AI and ML
+HTML,Web Development
+CSS,Web Development
+JavaScript,Web Development
+Flask,Web Development
+Django,Web Development
+FastAPI,Web Development
+Git,Tools
+GitHub,Tools
+Docker,Tools
+Streamlit,Tools

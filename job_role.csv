@@ -1,0 +1,7 @@
+
+Job_Role,Required_Skills
+Data Analyst,python,sql,excel,pandas,numpy,power bi,data analysis
+Machine Learning Engineer,python,machine learning,scikit-learn,deep learning,tensorflow,pytorch
+AI Engineer,python,artificial intelligence,machine learning,deep learning,nlp,fastapi
+NLP Engineer,python,nlp,natural language processing,machine learning,deep learning
+Computer Vision Engineer,python,computer vision,opencv,deep learning,tensorflow,pytorch
